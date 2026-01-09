@@ -1,1 +1,2 @@
 Blaine Lafreniere
+lafrenbl@oregonstate.edu
